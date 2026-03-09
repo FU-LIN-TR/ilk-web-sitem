@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formlar</title>
+  </head>
+  <body>
+    <form>
+      <p>Ad: <input type="text" /></p>
+      <p>Soyad: <input type="text" /></p>
+      <p>Yaş: <input type="number" /></p>
+      <p>Şifre: <input type="password" /></p>
+      <p>Email: <input type="email" /></p>
+      <p>Parolayı Hatırla <input type="checkbox" /></p>
+      <p>
+        Cinsiyetiniz:<br />
+        Erkek <input type="radio" name="gender" /> Kadın<input
+          type="radio"
+          name="gender"
+        />
+      </p>
+
+      <p>
+        Hobileriniz <br />
+
+        Yazılım <input type="checkbox" name="hobi" /> Müzik
+        <input type="checkbox" name="hobi" /> Spor
+        <input type="checkbox" name="hobi" />
+      </p>
+
+      <p>
+        Doğum Yeri: <br />
+        <select name="dogumyeri">
+          <option>İstanbul</option>
+          <option>Ankara</option>
+          <option>Kocaeli</option>
+          <option>Hatay</option>
+          <option>Bursa</option>
+        </select>
+      </p>
+
+      //Birden fazla seçenek için
+      <p>
+        Doğum Yeri: <br />
+        <select multiple="dogumyeri">
+          <option>İstanbul</option>
+          <option>Ankara</option>
+          <option>Kocaeli</option>
+          <option>Hatay</option>
+          <option>Bursa</option>
+        </select>
+      </p>
+    </form>
+  </body>
+</html>

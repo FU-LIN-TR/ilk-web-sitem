@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Positions</title>
+
+    <style>
+      .kutu {
+        width: 150px;
+        height: 150px;
+      }
+      #kutu1 {
+        background-color: red;
+        width: 100%;
+        position: sticky;
+        top: 0;
+      }
+      #kutu2 {
+        background-color: rgb(99, 95, 138);
+        position: absolute;
+        bottom: 0px;
+        right: 0px;
+      }
+      #kutu3 {
+        background-color: rgb(76, 161, 121);
+        position: relative;
+        top: -50px;
+        left: 500px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="kutu" id="kutu1">Kutu 1</div>
+    <p>
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iusto dolor
+      numquam mollitia velit dolore quas molestiae, beatae corrupti voluptates
+      voluptate.
+    </p>
+    <div class="kutu" id="kutu2">Kutu 2</div>
+    <div class="kutu" id="kutu3">Kutu 3</div>
+  </body>
+</html>

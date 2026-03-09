@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 7px;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  color: #fff;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  text-align: center;
+  background-color: #333;
+}
+a {
+  text-decoration: none;
+}
+p {
+  padding: 1.6rem 0;
+  font-size: 2rem;
+}
+img {
+  width: 100%;
+  height: auto;
+}
+.clearfix::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+header {
+  height: 60rem;
+}
+
+header .bg-image {
+  position: absolute;
+  background-image: url(img/header.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 60rem;
+  width: 100%;
+  opacity: 0.5;
+  z-index: -1;
+}
+header h1 {
+  padding: 12rem 0;
+  padding-bottom: 0;
+}
+
+.btn {
+  display: inline-block;
+  background: #6e1b1b;
+  color: #fff;
+  border: 1px solid #666;
+  padding: 1.6rem 3.2rem;
+  border-radius: 7px;
+  margin: 0.5rem;
+  transition: all 0.3s ease;
+  font-size: 2.5rem;
+}
+.btn:hover {
+  background: #fff;
+  color: #6e1b1b;
+}
+
+#section-a {
+  background-color: #f8f4f4;
+  padding: 3.2em;
+  color: #333;
+  font-size: 3rem;
+}
+#section-b {
+  padding: 2rem;
+}
+#section-b li {
+  background: #fff;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+.col ::content {
+  padding: 1.5rem;
+}
+#section-c {
+  background-color: #f8f4f4;
+  padding: 3.2rem;
+  color: #333;
+}
+
+#section-d .box {
+  padding: 5rem;
+}
+#section-d .box:first-child {
+  background-color: #b8ad15;
+}
+#section-d .box:last-child {
+  background-color: #1ca18b;
+}
+footer {
+  padding: 4rem;
+  background: #333;
+}
+footer a {
+  color: rgb(143, 96, 36);
+}
+
+@media screen and (min-width: 800px) {
+  html {
+    font-size: 10px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  html {
+    font-size: 12px;
+  }
+  #section-b li {
+    width: 28%;
+    margin: 1%;
+    display: inline-block;
+  }
+}
+.box {
+  width: 50%;
+  float: left;
+}

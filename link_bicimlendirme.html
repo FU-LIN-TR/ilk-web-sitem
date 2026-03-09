@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Link ve Buton Biçimlendirme</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <style>
+      a {
+        color: yellowgreen;
+        font-size: 15px;
+        text-decoration: none;
+        background-color: black;
+        padding: 20px;
+        border-radius: 10px;
+        margin: 10px;
+        position: relative;
+        top: 20px;
+      }
+
+      a:hover {
+        background-color: yellowgreen;
+        color: black;
+      }
+
+      .buton {
+        padding: 10px 20px;
+        background-color: rgb(92, 80, 80);
+        color: white;
+        border: none;
+        border-radius: 10px;
+        font-size: 18px;
+        margin: 10px;
+      }
+      .buton:hover {
+        background-color: rgb(121, 105, 105, 0.5);
+        color: black;
+      }
+
+      .buton2 {
+        padding: 10px 20px;
+        background-color: rgb(88, 36, 36);
+        color: white;
+        border: none;
+        border-radius: 10px;
+        font-size: 18px;
+        margin: 10px;
+      }
+      .buton2:hover {
+        background-color: rgba(214, 211, 161, 0.5);
+        color: black;
+      }
+
+      i {
+        color: rgb(131, 161, 152);
+      }
+    </style>
+  </head>
+
+  <body>
+    <a href="#">Link 1</a>
+    <a href="#">Link 2</a>
+    <a href="#">Link 3</a>
+    <a href="#">Link 4</a>
+
+    <br />
+    <br />
+    <br />
+    <br />
+
+    <button class="buton">Anasayfa</button>
+    <button class="buton">Hakkımızda</button>
+    <button class="buton">Kategoriler</button>
+    <button class="buton">İletişim</button>
+
+    <br />
+    <br />
+    <br />
+    <br />
+
+    <button class="buton2"><i class="fa-solid fa-house"></i> Anasayfa</button>
+    <button class="buton2">
+      <i class="fa-solid fa-circle-info"></i> Hakkımızda
+    </button>
+    <button class="buton2"><i class="fa-solid fa-list"></i> Kategoriler</button>
+    <button class="buton2"><i class="fa-solid fa-phone"></i> İletişim</button>
+  </body>
+</html>
